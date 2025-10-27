@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="ar" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NBA Player Stats Dashboard</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>NBA Player Stats Dashboard</h1>
+            <button id="darkModeToggle" class="dark-mode-btn">🌙 Dark Mode</button>
+        </header>
+        <div class="controls">
+            <div class="search-box">
+                <input 
+                    type="text" 
+                    id="searchInput" 
+                    placeholder="Search for a player..."
+                >
+            </div>
+            <div class="filter-box">
+                <select id="teamFilter">
+                    <option value="all">All Teams</option>
+                    <option value="76ers">Philadelphia 76ers</option>
+                    <option value="Knicks">New York Knicks</option>
+                    <option value="Thunder">Oklahoma City Thunder</option>
+                    <option value="Cavaliers">Cleveland Cavaliers</option>
+                    <option value="Mavericks">Dallas Mavericks</option>
+                    <option value="Nuggets">Denver Nuggets</option>
+                    <option value="Lakers">Los Angeles Lakers</option>
+                    <option value="Timberwolves">Minnesota Timberwolves</option>
+                    <option value="Suns">Phoenix Suns</option>
+                    <option value="Magic">Orlando Magic</option>
+                    <option value="Celtics">Boston Celtics</option>
+                    <option value="Bucks">Milwaukee Bucks</option>
+                    <option value="Heat">Miami Heat</option>
+                    <option value="Pacers">Indiana Pacers</option>
+                    <option value="Clippers">Los Angeles Clippers</option>
+                    <option value="Pelicans">New Orleans Pelicans</option>
+                </select>
+            </div>
+        </div>
+        <div class="table-container">
+            <table id="playersTable">
+                <thead>
+                    <tr>
+                        <th data-sort="name">Player Name ⇅</th>
+                        <th data-sort="team">Team ⇅</th>
+                        <th data-sort="points">Points ⇅</th>
+                        <th data-sort="assists">Assists ⇅</th>
+                        <th data-sort="rebounds">Rebounds ⇅</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <!-- Data will be inserted here by JavaScript -->
+                </tbody>
+            </table>
+        </div>
+        <div id="stats" class="stats-summary">
+            <p>Total Players: <span id="totalPlayers">0</span></p>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
